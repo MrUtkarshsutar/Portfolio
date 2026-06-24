@@ -1,115 +1,104 @@
-# Hi 👋, I'm Utkarsh Sutar
+# 🚀 Personal Portfolio Website
 
-### Aspiring Software Engineer | Problem Solver | Web Developer
+A modern and responsive portfolio website showcasing my skills, projects, achievements, and development journey as a Computer Science student and aspiring Software Engineer.
 
-🚀 Passionate about Software Development, Data Structures & Algorithms, and building impactful web applications.
-
-🌐 Portfolio: https://portfolio-nu-orpin-56.vercel.app
+🌐 Live Demo: https://portfolio-nu-orpin-56.vercel.app
 
 ---
 
-## 👨‍💻 About Me
+## 📌 Overview
 
-- 🎓 Computer Science Student
-- 💻 Solving DSA problems using Java
-- 🌱 Currently learning Full Stack Web Development
-- 🚀 Building real-world projects with React, Node.js, and Firebase
-- 🔍 Interested in Software Engineering, System Design, and Open Source
-- 📫 Reach me: your-email@example.com
+This portfolio serves as a digital representation of my technical skills, projects, and experience. It is designed with a modern UI, smooth animations, and a responsive layout to provide an engaging user experience across all devices.
 
 ---
 
-## 🌐 Portfolio
+## ✨ Features
 
-Visit my portfolio website:
-
-👉 **https://portfolio-nu-orpin-56.vercel.app**
-
-The portfolio showcases:
-- Projects
-- Technical Skills
-- Achievements
-- Learning Journey
+- Responsive Design
+- Modern UI/UX
+- Smooth Animations
+- Project Showcase
+- Skills Section
+- About Me Section
 - Contact Information
+- Fast Loading Performance
+- Mobile Friendly
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
 ### Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
 
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+### Styling & UI
+- CSS Animations
+- Flexbox
+- CSS Grid
+- Responsive Design
 
-### Database
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+### Deployment
+- Vercel
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 📚 Student Resource Portal
-A platform providing Previous Year Papers, Syllabus, Resources, and Academic Information.
-
-**Tech Stack:** React, Firebase, CSS
+### Version Control
+- Git
+- GitHub
 
 ---
 
-### 🤖 Campus Connect Chatbot
-AI-powered chatbot designed to assist students with academic resources and college-related information.
+## 📂 Sections
 
-**Tech Stack:** React, Node.js, Gemini API
+### 🏠 Home
+Professional introduction and hero section.
 
----
+### 👨‍💻 About
+Brief overview of my background, interests, and career goals.
 
-### 📅 Automatic Timetable Generator
-An intelligent timetable scheduling system using optimization algorithms to generate conflict-free timetables.
+### 🛠 Skills
+Showcasing technical skills including:
+- Java
+- JavaScript
+- React.js
+- Node.js
+- HTML
+- CSS
+- SQL
+- Git & GitHub
 
-**Tech Stack:** Python, SQLite, Genetic Algorithm
+### 🚀 Projects
+Featured projects with descriptions and technologies used.
 
----
-
-## 📈 GitHub Stats
-
-![Utkarsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=MrUtkarshsutar&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MrUtkarshsutar&layout=compact&theme=tokyonight)
-
----
-
-## 🔥 Streak Stats
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=MrUtkarshsutar&theme=tokyonight)
-
----
-
-## 🌐 Connect With Me
-
-- Portfolio: https://portfolio-nu-orpin-56.vercel.app
-- LinkedIn: Add Your LinkedIn URL
-- GitHub: https://github.com/MrUtkarshsutar
+### 📞 Contact
+Ways to connect and collaborate.
 
 ---
 
-### 💡 Quote
+## 🎯 Purpose
 
-> "Consistency beats talent when talent doesn't work hard."
+The goal of this portfolio is to:
 
-⭐ If you like my projects, consider giving them a star!
+- Showcase my technical skills
+- Highlight my development projects
+- Demonstrate my learning journey
+- Create a professional online presence
+- Connect with recruiters and developers
+
+---
+
+## 📸 Preview
+
+Visit the live portfolio:
+
+👉 https://portfolio-nu-orpin-56.vercel.app
+
+---
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/portfolio.git
