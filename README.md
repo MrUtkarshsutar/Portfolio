@@ -1,104 +1,91 @@
-# 🚀 Personal Portfolio Website
+<div align="center">
 
-A modern and responsive portfolio website showcasing my skills, projects, achievements, and development journey as a Computer Science student and aspiring Software Engineer.
+# Hi 👋, I'm Utkarsh Sutar
 
-🌐 Live Demo: https://portfolio-nu-orpin-56.vercel.app
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;Java+DSA+Enthusiast;React+Developer;Building+Projects+That+Matter" />
 
----
+### 🚀 Personal Portfolio Website
 
-## 📌 Overview
+🌐 **Live Portfolio**
+### https://portfolio-nu-orpin-56.vercel.app
 
-This portfolio serves as a digital representation of my technical skills, projects, and experience. It is designed with a modern UI, smooth animations, and a responsive layout to provide an engaging user experience across all devices.
+<img src="https://img.shields.io/badge/Status-Live-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Built%20With-React-blue?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Hosted%20On-Vercel-black?style=for-the-badge" />
 
----
-
-## ✨ Features
-
-- Responsive Design
-- Modern UI/UX
-- Smooth Animations
-- Project Showcase
-- Skills Section
-- About Me Section
-- Contact Information
-- Fast Loading Performance
-- Mobile Friendly
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ About The Portfolio
+
+This portfolio is a modern and responsive web application designed to showcase my:
+
+💻 Projects  
+🚀 Technical Skills  
+📚 Learning Journey  
+🏆 Achievements  
+📞 Contact Information
+
+The goal is to create a professional online presence and demonstrate my growth as a Software Developer.
+
+---
+
+## 🛠 Tech Stack
+
+<div align="center">
 
 ### Frontend
-- React.js
-- JavaScript (ES6+)
-- HTML5
-- CSS3
 
-### Styling & UI
-- CSS Animations
-- Flexbox
-- CSS Grid
-- Responsive Design
+<img src="https://skillicons.dev/icons?i=react,js,html,css" />
 
-### Deployment
-- Vercel
+### Backend & Database
 
-### Version Control
-- Git
-- GitHub
+<img src="https://skillicons.dev/icons?i=nodejs,express,mysql,firebase" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</div>
 
 ---
 
-## 📂 Sections
+## 🎯 Features
 
-### 🏠 Home
-Professional introduction and hero section.
+✨ Modern UI Design
 
-### 👨‍💻 About
-Brief overview of my background, interests, and career goals.
+📱 Fully Responsive Layout
 
-### 🛠 Skills
-Showcasing technical skills including:
-- Java
-- JavaScript
-- React.js
-- Node.js
-- HTML
-- CSS
-- SQL
-- Git & GitHub
+⚡ Fast Performance
 
-### 🚀 Projects
-Featured projects with descriptions and technologies used.
+🎨 Smooth Animations
 
-### 📞 Contact
-Ways to connect and collaborate.
+🚀 Interactive Project Showcase
+
+📞 Easy Contact Access
+
+🌙 Clean User Experience
 
 ---
 
-## 🎯 Purpose
+## 📂 Portfolio Sections
 
-The goal of this portfolio is to:
+🏠 Hero Section
 
-- Showcase my technical skills
-- Highlight my development projects
-- Demonstrate my learning journey
-- Create a professional online presence
-- Connect with recruiters and developers
+👨‍💻 About Me
 
----
+🛠 Technical Skills
 
-## 📸 Preview
+🚀 Projects
 
-Visit the live portfolio:
+📈 Experience
 
-👉 https://portfolio-nu-orpin-56.vercel.app
+📞 Contact
 
 ---
 
-## 🚀 Installation
-
-Clone the repository:
+## 🚀 Quick Start
 
 ```bash
 git clone https://github.com/your-username/portfolio.git
