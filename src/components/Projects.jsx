@@ -13,6 +13,7 @@ import {
   Play,
   ShoppingBag,
   Sparkles,
+  Warehouse,
   Workflow,
 } from "lucide-react";
 import EngiWorldSimulator from "./EngiWorldSimulator.jsx";
@@ -24,6 +25,8 @@ const projectIcons = {
   jarvis: Bot,
   movie: Film,
   scheduler: CalendarDays,
+  timetable: CalendarDays,
+  cold_storage: Warehouse,
   chat: MessageCircle,
   spotify: Music,
   todo: ListTodo,

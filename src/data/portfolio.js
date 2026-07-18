@@ -171,94 +171,25 @@ export const projects = [
     image: "",
   },
   {
-    id: "movie",
-    title: "Movie System",
-    stack: "React and Vite",
-    accent: "amber",
-    description:
-      "A React movie browsing interface with reusable movie cards, modern UI structure, and Vite-powered development workflow.",
-    detail: "Entertainment UI",
-    image: "/project-images/movie-hero.png",
-  },
-  {
-    id: "scheduler",
-    title: "Scheduling System",
-    stack: "Python and SQLite",
+    id: "timetable",
+    title: "SAE Timetable Generator",
+    stack: "Python, Flask, SQLite",
     accent: "violet",
     description:
-      "An intelligent timetable generation system designed to automate academic schedules, allocate classrooms and teachers, and solve constraint conflicts.",
-    detail: "Algorithmic engine",
-    image: "",
+      "An automated academic scheduling application resolving constraint conflicts to generate class, teacher, and room timetables with ReportLab PDF export.",
+    repo: "https://github.com/MrUtkarshsutar/SAETimetableGen",
+    detail: "Algorithmic Engine",
+    image: "/project-images/timetable-preview.jpg",
   },
   {
-    id: "chat",
-    title: "Chat Application",
-    stack: "HTML, CSS, JavaScript",
-    accent: "cyan",
-    description:
-      "A lightweight browser-based chat interface prototype focused on conversation layout, message UI, and frontend interaction patterns.",
-    detail: "Frontend prototype",
-    image: "",
-  },
-  {
-    id: "spotify",
-    title: "Spotify Clone",
-    stack: "HTML and CSS",
+    id: "cold_storage",
+    title: "Cold Storage ERP",
+    stack: "React, Spring Boot, Postgres",
     accent: "emerald",
     description:
-      "A music player UI clone with playlist cards, sidebar navigation, media controls, album artwork, and responsive layout practice.",
-    detail: "UI clone",
-    image: "/project-images/spotify-card.jpeg",
-  },
-  {
-    id: "todo",
-    title: "To-do App",
-    stack: "HTML, CSS, JavaScript",
-    accent: "amber",
-    description:
-      "A task management app for adding, organizing, and updating daily tasks with simple JavaScript state and a clean browser UI.",
-    detail: "Productivity tool",
-    image: "",
-  },
-  {
-    id: "utkarshweb",
-    title: "UtkarshWeb eCommerce",
-    stack: "HTML, CSS, JavaScript",
-    accent: "violet",
-    description:
-      "A responsive eCommerce website practice project with product grids, banners, category sections, newsletter UI, and mobile-friendly layouts.",
-    detail: "eCommerce UI",
-    image: "/project-images/utkarshweb-desktop.png",
-  },
-  {
-    id: "hover",
-    title: "Hover Effects Lab",
-    stack: "HTML and CSS",
-    accent: "cyan",
-    description:
-      "A focused CSS mini project exploring hover states, transitions, transforms, and interactive visual effects for web UI polish.",
-    detail: "CSS interaction lab",
-    image: "",
-  },
-  {
-    id: "agentlab",
-    title: "Agent Orchestrator Lab",
-    stack: "JavaScript",
-    accent: "violet",
-    description:
-      "A JavaScript experiment with orchestrator and specialized agent modules for coordinating task-specific logic across multiple agents.",
-    detail: "JavaScript architecture",
-    image: "",
-  },
-  {
-    id: "portfolio",
-    title: "Developer Portfolio",
-    stack: "React and Tailwind",
-    accent: "amber",
-    description:
-      "An interactive portfolio featuring a mock CLI, journey map, dynamic skill metrics, and visual simulators showcasing frontend engineering.",
-    detail: "Self-referenced",
-    image: "",
+      "A role-based enterprise management system with real-time stock edit options, available storage & rack overviews, inward/outward registers, and PDF reporting.",
+    detail: "Enterprise System",
+    image: "/project-images/cold-storage-preview.png",
   },
 ];
 
@@ -297,7 +228,8 @@ export const terminalCommands = {
       "Flatmate: full-stack accommodation and flatmate matching platform.",
       "EngiWorld: engineering resource platform built with React and Express.",
       "Sara AI Assistant: offline Python voice assistant with local AI capabilities.",
-      "Movie System, Spotify Clone, To-do App, Chat Application, and UI practice projects.",
+      "Timetable Generator: automated constraint-based scheduler using Flask and SQLite.",
+      "Cold Storage ERP: enterprise inventory & storage system built with Spring Boot and React.",
     ],
   },
   journey: {
