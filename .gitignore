@@ -38,3 +38,6 @@ vite-dev.log
 vite-dev.err
 git_out.txt
 git_err.txt
+
+.vercel
+.env*

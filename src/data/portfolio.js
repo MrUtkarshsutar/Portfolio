@@ -168,7 +168,7 @@ export const projects = [
     description:
       "An offline Windows voice assistant with wake word detection, local AI chat, app launching, reminders, notes, clipboard history, Pomodoro mode, and system controls.",
     detail: "AI assistant",
-    image: "",
+    image: "/project-images/sara-preview.png",
   },
   {
     id: "timetable",
@@ -179,7 +179,7 @@ export const projects = [
       "An automated academic scheduling application resolving constraint conflicts to generate class, teacher, and room timetables with ReportLab PDF export.",
     repo: "https://github.com/MrUtkarshsutar/SAETimetableGen",
     detail: "Algorithmic Engine",
-    image: "/project-images/timetable-preview.jpg",
+    image: "/project-images/timetable-preview.png",
   },
   {
     id: "cold_storage",
