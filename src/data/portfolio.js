@@ -140,16 +140,6 @@ export const learningTimeline = {
 
 export const projects = [
   {
-    id: "flatmate",
-    title: "Flatmate",
-    stack: "React, Node.js, Express, MongoDB",
-    accent: "emerald",
-    description:
-      "A flatmate and shared accommodation platform with listings, search, authentication, chat, dashboards, and a deal-locking workflow for safer room sharing.",
-    detail: "Full-stack platform",
-    image: "/project-images/flatmate-hero.png",
-  },
-  {
     id: "engiworld",
     title: "EngiWorld",
     stack: "React, Vite, Express",
@@ -225,7 +215,6 @@ export const terminalCommands = {
   projects: {
     title: "Featured projects",
     lines: [
-      "Flatmate: full-stack accommodation and flatmate matching platform.",
       "EngiWorld: engineering resource platform built with React and Express.",
       "Sara AI Assistant: offline Python voice assistant with local AI capabilities.",
       "Timetable Generator: automated constraint-based scheduler using Flask and SQLite.",

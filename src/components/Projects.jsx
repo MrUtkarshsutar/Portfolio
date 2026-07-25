@@ -20,7 +20,6 @@ import EngiWorldSimulator from "./EngiWorldSimulator.jsx";
 import { projects } from "../data/portfolio.js";
 
 const projectIcons = {
-  flatmate: Home,
   engiworld: BookOpen,
   jarvis: Bot,
   movie: Film,
